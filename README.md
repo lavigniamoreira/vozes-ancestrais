@@ -65,7 +65,17 @@ Durante o desenvolvimento, foram aplicados diferentes recursos da linguagem SQL:
 
 Os diagramas conceitual e lógico representam a estrutura das entidades, seus atributos e os relacionamentos estabelecidos entre elas.
 
-*Os diagramas serão disponibilizados nesta seção.*
+Modelagem do banco de dados
+
+Os diagramas abaixo representam a estrutura do banco de dados, incluindo suas entidades, atributos e relacionamentos.
+
+Modelo conceitual
+
+
+
+Modelo lógico
+
+
 
 ## Origem dos dados
 
