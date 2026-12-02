@@ -67,12 +67,12 @@ Os diagramas abaixo representam a estrutura do banco de dados, incluindo suas en
 
 ### Modelo conceitual
 
-![Modelo conceitual](./docs/modelo-conceitual.png)
-
-### Modelo lógico
 
 ![Modelo lógico](./docs/modelo-logico.png)
 
+### Modelo lógico
+
+![Modelo conceitual](./docs/modelo-conceitual.png)
 
 ## Origem dos dados
 
