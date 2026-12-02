@@ -1,4 +1,7 @@
-# Vozes Ancestrais
+
+<p align="center">
+  <img src="./docs/imagens/banner.png" width="100%" alt="Natureza e Identidade Indígena">
+</p># Vozes Ancestrais
 <p align="center">
   <img src="https://img.shields.io/badge/Oracle%20APEX-Database-red?logo=oracle" />
   <img src="https://img.shields.io/badge/SQL-Relational%20Database-blue" />
