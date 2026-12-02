@@ -1,4 +1,9 @@
 # Vozes Ancestrais
+<p align="center">
+  <img src="https://img.shields.io/badge/Oracle%20APEX-Database-red?logo=oracle" />
+  <img src="https://img.shields.io/badge/SQL-Relational%20Database-blue" />
+  <img src="https://img.shields.io/badge/Draw.io-Modeling-orange" />
+</p>
 **Banco de Dados Relacional para organização de informações sobre povos indígenas, línguas e patrimônio linguístico.**
 
 ---
